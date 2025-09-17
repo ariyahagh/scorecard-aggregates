@@ -1,0 +1,32 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Project env & secrets (store tokens here, not in code)
+.Renviron
+.env
+.env.*
+
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+
+# rsconnect deployment artifacts (optional to ignore)
+rsconnect/
+
+# renv cache/libs (commit renv.lock, ignore the library)
+renv/library/
+renv/staging/
+
+# Logs / temp
+*.log
+*.tmp
+~$*
+
+# Node/Quarto/bookdown caches (if ever used)
+node_modules/
+_cache/
+_site/
+docs/
